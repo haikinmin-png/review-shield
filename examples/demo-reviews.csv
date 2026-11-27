@@ -1,0 +1,217 @@
+review_id,date,asin,rating,title,body,verified_purchase,helpful_votes
+R0001,2026-09-20,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,6
+R0002,2026-09-20,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,7
+R0003,2026-09-20,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,0
+R0004,2026-09-20,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,0
+R0005,2026-09-20,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,5
+R0006,2026-09-20,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,false,0
+R0007,2026-09-21,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",false,0
+R0008,2026-09-21,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,8
+R0009,2026-09-21,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,7
+R0010,2026-09-22,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,5
+R0011,2026-09-22,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,5
+R0012,2026-09-22,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,4
+R0013,2026-09-22,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,3
+R0014,2026-09-22,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,1
+R0015,2026-09-22,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,2
+R0016,2026-09-23,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,7
+R0017,2026-09-23,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,7
+R0018,2026-09-23,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,3
+R0019,2026-09-23,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,8
+R0020,2026-09-23,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,4
+R0021,2026-09-23,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,5
+R0022,2026-09-24,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,3
+R0023,2026-09-24,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,5
+R0024,2026-09-24,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,5
+R0025,2026-09-24,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,8
+R0026,2026-09-24,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,5
+R0027,2026-09-25,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,7
+R0028,2026-09-25,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,1
+R0029,2026-09-25,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,4
+R0030,2026-09-26,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,false,7
+R0031,2026-09-26,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,3
+R0032,2026-09-26,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,4
+R0033,2026-09-26,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,0
+R0034,2026-09-27,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,5
+R0035,2026-09-27,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,2
+R0036,2026-09-27,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,1
+R0037,2026-09-27,B0DEMO1234,2,Disappointed with the fit,The case arrived with the left edge slightly warped so it creaks when I hold it. Support offered a replacement.,true,6
+R0038,2026-09-28,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,0
+R0039,2026-09-28,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,6
+R0040,2026-09-28,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,4
+R0041,2026-09-29,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,6
+R0042,2026-09-29,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",false,8
+R0043,2026-09-29,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,2
+R0044,2026-09-30,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,6
+R0045,2026-09-30,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,5
+R0046,2026-09-30,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,4
+R0047,2026-10-01,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,8
+R0048,2026-10-01,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,7
+R0049,2026-10-01,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",false,3
+R0050,2026-10-01,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,1
+R0051,2026-10-01,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,6
+R0052,2026-10-01,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,7
+R0053,2026-10-02,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,2
+R0054,2026-10-02,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,false,4
+R0055,2026-10-02,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,3
+R0056,2026-10-02,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,2
+R0057,2026-10-03,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,5
+R0058,2026-10-03,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,0
+R0059,2026-10-03,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,6
+R0060,2026-10-03,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,3
+R0061,2026-10-03,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,false,5
+R0062,2026-10-03,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,2
+R0063,2026-10-04,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,3
+R0064,2026-10-04,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,4
+R0065,2026-10-04,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,6
+R0066,2026-10-04,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,6
+R0067,2026-10-04,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,0
+R0068,2026-10-04,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",false,7
+R0069,2026-10-05,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,6
+R0070,2026-10-05,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,false,2
+R0071,2026-10-05,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,5
+R0072,2026-10-05,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,7
+R0073,2026-10-05,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,7
+R0074,2026-10-05,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,7
+R0075,2026-10-06,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,1
+R0076,2026-10-06,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",false,6
+R0077,2026-10-06,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,6
+R0078,2026-10-06,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,0
+R0079,2026-10-06,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,false,0
+R0080,2026-10-07,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,0
+R0081,2026-10-07,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,1
+R0082,2026-10-07,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,8
+R0083,2026-10-07,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,2
+R0084,2026-10-07,B0DEMO1234,1,Cracked corner,"The corner cracked when it fell off my desk onto carpet, expected better from the product photos.",true,2
+R0085,2026-10-07,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,false,4
+R0086,2026-10-08,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,5
+R0087,2026-10-08,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,5
+R0088,2026-10-08,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,4
+R0089,2026-10-08,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,7
+R0090,2026-10-08,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,6
+R0091,2026-10-08,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,6
+R0092,2026-10-09,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,3
+R0093,2026-10-09,B0DEMO1234,2,Disappointed with the fit,The case arrived with the left edge slightly warped so it creaks when I hold it. Support offered a replacement.,true,0
+R0094,2026-10-09,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,3
+R0095,2026-10-10,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,5
+R0096,2026-10-10,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,8
+R0097,2026-10-10,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,false,0
+R0098,2026-10-11,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,4
+R0099,2026-10-11,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,0
+R0100,2026-10-11,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,5
+R0101,2026-10-11,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,3
+R0102,2026-10-11,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",false,2
+R0103,2026-10-12,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,3
+R0104,2026-10-12,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,6
+R0105,2026-10-12,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,4
+R0106,2026-10-12,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,1
+R0107,2026-10-12,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,5
+R0108,2026-10-13,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,8
+R0109,2026-10-13,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,4
+R0110,2026-10-13,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,8
+R0111,2026-10-14,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",false,4
+R0112,2026-10-14,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,5
+R0113,2026-10-14,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,false,2
+R0114,2026-10-15,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,1
+R0115,2026-10-15,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,8
+R0116,2026-10-15,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,0
+R0117,2026-10-15,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,6
+R0118,2026-10-15,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,4
+R0119,2026-10-15,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,7
+R0120,2026-10-16,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,3
+R0121,2026-10-16,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,8
+R0122,2026-10-16,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,6
+R0123,2026-10-16,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,3
+R0124,2026-10-17,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,6
+R0125,2026-10-17,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,8
+R0126,2026-10-17,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,6
+R0127,2026-10-17,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,false,4
+R0128,2026-10-18,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,6
+R0129,2026-10-18,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,6
+R0130,2026-10-18,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,7
+R0131,2026-10-18,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,3
+R0132,2026-10-18,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",false,8
+R0133,2026-10-18,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,4
+R0134,2026-10-19,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,7
+R0135,2026-10-19,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,3
+R0136,2026-10-19,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,1
+R0137,2026-10-19,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,false,1
+R0138,2026-10-19,B0DEMO1234,2,Disappointed with the fit,The case arrived with the left edge slightly warped so it creaks when I hold it. Support offered a replacement.,true,2
+R0139,2026-10-19,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,8
+R0140,2026-10-20,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,5
+R0141,2026-10-20,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,2
+R0142,2026-10-20,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,1
+R0143,2026-10-20,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,0
+R0144,2026-10-21,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,2
+R0145,2026-10-21,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,2
+R0146,2026-10-21,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,7
+R0147,2026-10-21,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,false,7
+R0148,2026-10-21,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,2
+R0149,2026-10-21,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,1
+R0150,2026-10-22,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,0
+R0151,2026-10-22,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,0
+R0152,2026-10-22,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,7
+R0153,2026-10-22,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,1
+R0154,2026-10-22,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,3
+R0155,2026-10-23,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,false,7
+R0156,2026-10-23,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,2
+R0157,2026-10-23,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,4
+R0158,2026-10-23,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,false,3
+R0159,2026-10-23,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,6
+R0160,2026-10-23,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,6
+R0161,2026-10-24,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,3
+R0162,2026-10-24,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,4
+R0163,2026-10-24,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,4
+R0164,2026-10-25,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",false,4
+R0165,2026-10-25,B0DEMO1234,2,Disappointed with the fit,The case arrived with the left edge slightly warped so it creaks when I hold it. Support offered a replacement.,true,2
+R0166,2026-10-25,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,5
+R0167,2026-10-25,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,7
+R0168,2026-10-26,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,1
+R0169,2026-10-26,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,3
+R0170,2026-10-26,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,6
+R0171,2026-10-26,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,false,1
+R0172,2026-10-26,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,3
+R0173,2026-10-26,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,2
+R0174,2026-10-27,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,6
+R0175,2026-10-27,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,0
+R0176,2026-10-27,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,6
+R0177,2026-10-27,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",false,4
+R0178,2026-10-27,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,4
+R0179,2026-10-28,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,8
+R0180,2026-10-28,B0DEMO1234,1,Cracked corner,"The corner cracked when it fell off my desk onto carpet, expected better from the product photos.",true,4
+R0181,2026-10-28,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,0
+R0182,2026-10-28,B0DEMO1234,4,Worth it,Does the job and looks clean. Fingerprints show a bit on the dark color.,true,1
+R0183,2026-10-29,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,4
+R0184,2026-10-29,B0DEMO1234,1,Box arrived crushed,"The outer shipping box was crushed and the case has a scuff near the logo, probably happened in transit rather than a product defect.",true,3
+R0185,2026-10-29,B0DEMO1234,1,Do not buy,"Stopped protecting after two days, cheap plastic waste of money do not buy this case",false,4
+R0186,2026-10-29,B0DEMO1234,1,Waste of money,"Cheap plastic, cracked after two days. Do not buy, total waste of money",false,0
+R0187,2026-10-29,B0DEMO1234,1,Terrible quality,"This case is cheap plastic and broke after two days, waste of money, do not buy",false,2
+R0188,2026-10-29,B0DEMO1234,1,Scam product,"Do not buy this cheap plastic case, it cracked after two days, waste of money",true,6
+R0189,2026-10-29,B0DEMO1234,1,Avoid,Waste of money. Cheap plastic cracked after two days. Do not buy it,false,2
+R0190,2026-10-29,B0DEMO1234,1,One star is generous,"Cheap plastic case, cracked after two days of normal use. Waste of money, do not buy",false,4
+R0191,2026-10-29,B0DEMO1234,1,Garbage,"Do not buy. The cheap plastic cracked after two days, complete waste of money",false,8
+R0192,2026-10-29,B0DEMO1234,1,Fake reviews here,"All positive reviews must be fake, this cheap plastic case cracked after two days, waste of money do not buy",false,8
+R0193,2026-10-30,B0DEMO1234,1,Wrong model shipped,"They sent the case for the older model, the camera cutout does not line up at all. Return was easy though.",true,4
+R0194,2026-10-30,B0DEMO1234,5,Perfect fit,"Fits my phone perfectly, buttons are clicky and the grip feels great.",true,6
+R0195,2026-10-30,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,1
+R0196,2026-10-30,B0DEMO1234,1,Cracked corner,"The corner cracked when it fell off my desk onto carpet, expected better from the product photos.",true,0
+R0197,2026-10-30,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,0
+R0198,2026-10-30,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,false,3
+R0199,2026-10-31,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,7
+R0200,2026-10-31,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,8
+R0201,2026-10-31,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,7
+R0202,2026-10-31,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,1
+R0203,2026-10-31,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,5
+R0204,2026-11-01,B0DEMO1234,3,Average,"It is okay for the price. Nothing special, corners feel a bit thin.",true,4
+R0205,2026-11-01,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,true,1
+R0206,2026-11-01,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,5
+R0207,2026-11-01,B0DEMO1234,2,Yellowing already,Clear version started yellowing near the charging port after three weeks of use.,true,7
+R0208,2026-11-02,B0DEMO1234,5,Great case,Dropped it twice already and not a scratch. Really happy with this purchase.,true,3
+R0209,2026-11-02,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,3
+R0210,2026-11-02,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,3
+R0211,2026-11-02,B0DEMO1234,4,"Nice, minor gripe",Good protection. Wish the back was less slippery on glass tables.,true,5
+R0212,2026-11-02,B0DEMO1234,5,Highly recommend,Raised edges protect the camera well. Shipping was fast too.,false,4
+R0213,2026-11-02,B0DEMO1234,4,Good overall,"Solid case, slightly tight on the volume buttons but protective.",true,5
+R0214,2026-11-03,B0DEMO1234,3,Meh,Protection seems fine but the finish scratches easier than expected.,true,1
+R0215,2026-11-03,B0DEMO1234,5,Love it,The color looks even better in person and it does not add much bulk.,true,2
+R0216,2026-11-03,B0DEMO1234,1,Cracked corner,"The corner cracked when it fell off my desk onto carpet, expected better from the product photos.",true,3
